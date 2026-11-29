@@ -29,3 +29,19 @@ the jump region. CPU-specific reserved encodings, canonical-field validation,
 coprocessors, execution, metadata bindings and instruction extensions remain
 caller-owned. Common selector presence does not authorize an encoding in every
 CPU profile.
+
+## Used by
+
+Public repositories that pin this core as a submodule today:
+
+- [psxrecomp](https://github.com/RetroPortingToolKit/psxrecomp) — Sony PlayStation
+
+---
+
+<p align="center">
+  <sub><b>R.A.I.D. — Retro AI Development</b> · a Discord for AI-assisted retro reverse-engineering, decomp &amp; recomp</sub>
+</p>
+
+<p align="center">
+  <a href="https://discord.gg/Ad9BwSzctP"><img src=".github/raid-discord.png" alt="Join the Retro AI Development (R.A.I.D.) Discord" width="200"></a>
+</p>
